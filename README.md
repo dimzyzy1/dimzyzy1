@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm dimzyzy1 👋</h1>
+<h1 align="center">Hi, I'm Dimas 👋</h1>
 
 <p align="center">
   <strong>Windows automation · PowerShell · GitHub Actions</strong>
