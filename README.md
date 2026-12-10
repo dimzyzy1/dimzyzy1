@@ -1,16 +1,35 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm dimzyzy1 👋</h1>
 
-<!--
-**dimzyzy1/dimzyzy1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <strong>Windows automation · PowerShell · GitHub Actions</strong>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  I build and maintain automation workflows for Windows environments.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/dimzyzy1/EnigMano-Win10-GCRD-Instance">
+    <img src="https://img.shields.io/badge/Featured%20Project-EnigMano-181717?style=for-the-badge&logo=github" alt="EnigMano project" />
+  </a>
+</p>
+
+---
+
+### Featured project
+
+#### [EnigMano Windows 10](https://github.com/dimzyzy1/EnigMano-Win10-GCRD-Instance)
+
+A GitHub Actions workflow for setting up a Windows 10 environment, with configuration and installation steps managed through PowerShell.
+
+### Tools used
+
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+---
+
+<p align="center">
+  <a href="https://github.com/dimzyzy1">GitHub profile</a>
+</p>
